@@ -12,44 +12,26 @@ redirect_from:
 <!-- WITH YOUR OWN CONTENT. DO NOT SUBMIT ROBIN HOKIE'S WORDS.    -->
 <!-- ============================================================ -->
 
-I am a senior in the School of Communication at Virginia Tech, concentrating in
-strategic communication and digital media, set to graduate in May 2027. This portfolio
+I am a senior in the School of Communication at Virginia Tech, majoring in communication and have a minor in professional sales, set to graduate in May 2027. This portfolio
 covers my full four years in the major — from my first public speaking course as a
-freshman through CMST 4714: The Human Communicator in an Era of AI, the capstone-style
-course I am finishing this semester. It exists to answer a question I first ran into as
-an eighteen-year-old annoyed at my own Instagram feed, long before I had the vocabulary
-for it: what does a human communicator actually do that an AI cannot?
+freshman COMM 1015: Communication Skills, through CMST 4714: Senior Seminar the communicator of AI
+course I am finishing this semester. It exists to answer a question theat has been prevelant with the growing field of AI, what does a human communicator actually do that an AI cannot?
 
-My short answer, after four years of coursework and, this semester, sitting with
-Shannon and Weaver, Escarpit, Hall, and Eco: a human communicator does not just
-transmit information. She produces meaning in a specific social and historical context,
-for a specific reader, in full awareness that her words will be interpreted,
-reinterpreted, and — now — processed by systems that have their own intentions about
-what content should reach which audience.
+My brief answer, after four years of academic study and, in this semester, having sat with Shannon & Weaver, Escarpit, Hall, and Eco: the human communicator does more than simply transmit information. They creates meaning within a particular socio-historical context, for a particular audience, fully aware that the words will be interpreted, reinterpreted, and, at present, filtered through systems that themselves have intentions about what content should reach which audience.
 
-That last part is what CMST 4714 calls *intentio algorithmi*. Understanding it does not
-make me pessimistic about my field. It makes me clearer about what I am actually being
-hired to do — and looking back at my earlier coursework, I can see I was circling this
-question long before I had a name for it.
+And that’s where CMST 4714 *intentio algorithmi* comes into play. Realizing this does not make me have doubts about my the communication field. Instead, it makes me realize what it is that I’m really supposed to be doing, and when I look back at my previous coursework, I realize that I’ve been dancing around this issue all along.
 
 ## What I bring
 
-Alongside my coursework, I have spent two years as a writer and content coordinator for
-a regional nonprofit focused on housing equity, and I interned for a summer with a
-mid-size marketing agency where I watched a content team adopt AI drafting tools and
-spend more time editing for tone than they had previously spent writing. Both
-experiences show up directly in this portfolio: as course projects that used them as
-real case studies, and as the practical experience that keeps my theoretical arguments
-honest.
+Alongside my coursework, I have spent a year and two summers as a sales intern for the company Eliquent Life Sciences. Here i learned skills that AI can not compete with. Such as understanding clients based on their problems and emotions, learning to give skillful but prescise presentations and how to communicate in a corporate world with more skilled individuals than me. On top of that I have held to executive positions for my sorority Delta Gamma. My first was VP: Member Education where i lead a class of 68 girls through the transition into the chapter. Then I served as VP: Communication where I was a liaison between my executive team and the chapter to help improve the expectations as a chapter. These can be seen in this portfolio: with personal experience in the world of communication outside of academic life, and through coursework with connection to communication projects.
 
 ## This portfolio
 
 The work below is organized chronologically by academic year, from my first public
-speaking course as a freshman to the AI analysis memos and presentation I produced this
+speaking course as a freshman to the senior seminar coursework I produced this
 fall in CMST 4714. None of it is a polished final product — each piece is a document of
 thinking in progress at a particular point in my education, and read together they are
-meant to show development, not just a final semester's output. The revision history of
-this repository shows how the CMST 4714 pieces specifically developed.
+meant to show development, not just a final semester's output.
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE. START YOUR OWN ABOUT PAGE ABOVE THIS LINE.  -->
