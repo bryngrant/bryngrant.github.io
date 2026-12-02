@@ -61,15 +61,8 @@ environment.
 
 - CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
 - CMST 3124: Interpersonal Communication (Junior, Spring 2026)
-- COMM 2124: Intro to Comm Research (Junior, Fall 2025)
-- COMM 2024: Media Writing (Sophomore, Spring 2024)
-- CMST 2064: Rhetoric & Societal Change (Sophomore, Fall 2024)
-- CMST 1015: Communictaion Skills (Freshman, Fall 2023)
+- COMM 2024: Media Writing (Sophomore, Fall 2024)
 
-## Additional Relevant Coursework
-
-- MKTG 4554: Principles of Professional Selling
-- MKTG 3104: Marketing Managemnet
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE. REPLACE WITH YOUR OWN CV ABOVE THIS LINE.   -->

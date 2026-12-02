@@ -1,10 +1,10 @@
 ---
-title: "Digital Campaign Plan: Blacksburg Housing Equity Coalition"
-excerpt: "A social media content campaign built for a real nonprofit client in my digital media writing course."
+title: "Final Project: Relationship Podcast"
+excerpt: "A podcast made between group members that talk about relationships; friendship, co-workers, family, ect. It connects these to interpersonal communication relationship types."
 collection: portfolio
-course: "CMST 3054: Digital Media Writing"
-term: "Fall 2024"
-date: 2024-11-20
+course: "CMST 3124: Interpersonal Communication"
+term: "Spring 2026"
+date: 2026-05-11
 ---
 
 <!-- ============================================================ -->
@@ -12,52 +12,26 @@ date: 2024-11-20
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** Client-Based Digital Campaign Plan (semester-long project)
-**Submitted:** November 20, 2024
-**Client:** Blacksburg Housing Equity Coalition (where I had just started as a
-volunteer content writer)
-**Audience:** Course instructor, client contact, and class critique panel
+**Assignment:** Final Podcast Recording 
+**Submitted:** May 11, 2026
 
 ---
 
-## Campaign brief
+## Podcast Script
 
-The coalition needed a four-week social content plan to promote a plain-language guide
-to housing assistance programs ahead of the county's application deadline. My plan
-covered platform selection, a content calendar, sample posts, and a short measurement
-plan.
+[Link to script (PDF)](files/final-script.pdf)
 
-**Platform decision:** I recommended Facebook over Instagram as the primary platform,
-against my initial instinct, after looking at the coalition's actual audience data —
-older residents and non-English-dominant households were disproportionately reached
-through Facebook groups run by local churches and civic associations. This was the
-first time a class project forced me to design for a documented audience instead of an
-assumed one.
+This podcast was a final project to apply what we learned in interpersonal communication to a fake podcast. Below is a summary of what the 30-minute long podcast included.
 
-**Sample post (Week 2, English/Spanish pair):**
+Our podcast was called Reality Check and we emphasize the significance of interpersonal communication and its influence on various kinds of relationships that people have during their life. In our podcast, we consider five kinds of relationships, namely romantic relationships, friendships, relationships in the workplace, sibling relationships, and relationships with parents. For each kind of relationships, we consider two real-life examples provided by our listeners and give our advice based on outside sources, our own experiences, and the concepts that we have learned during this course. The topics we discuss include honesty in romantic relationships, loyalty and reciprocity in friendships, lack of recognition in the workplace, conflicts between siblings, and healthy boundaries with parents. Each group member works with one kind of relationships, while other members of the group give their opinions and advice.
 
-> Need help applying for housing assistance before the December 1 deadline? Our free
-> guide walks you through it step by step — no jargon, no wrong answers. Link in bio,
-> or stop by our Wednesday office hours at the community center.
->
-> ¿Necesita ayuda para solicitar asistencia de vivienda antes del 1 de diciembre?
-> Nuestra guía gratuita lo explica paso a paso. Enlace en la biografía, o visítenos los
-> miércoles en el centro comunitario.
-
-**Measurement plan:** link clicks to the guide, office-hours attendance during the
-campaign window, and — since the coalition explicitly did not want vanity metrics —
-a follow-up count of completed applications where the client was able to track them.
+Overall, the main purpose of our fake podcast was for our "listeners" to comprehend how successful communication can influence their relationships and prevent minor issues from becoming major problems. Through our discussion, we repeatedly talk about how I-statements, communicating our feelings instead of personal attacks, setting boundaries, and empathy can play an important role. Even though all relationships are unique, there is some overlap between the types of communication skills that can be used in all situations. At the same time, we also mention how avoiding discomforting discussions can lead to resentment, misunderstandings, and mistrust over time. Finally, we conclude by stating that healthy relationships are not based on perfection but on honesty, joint work, respect, and communication.
 
 ---
 
 **Reflection** *(added for portfolio)*
 
-This was the first project where "know your audience" stopped being a slogan and
-became a set of decisions I had to defend to a real client who would use my work. The
-platform-selection reversal is the part I'm proudest of: my first draft optimized for
-what looked good in class, and the client's actual usage data made me redo it. That
-habit — check what you assume against what you can verify — is the same instinct I now
-apply to auditing AI-drafted content for algorithmic audience assumptions in CMST 4714.
+This was a really fun project. It not only was a good ending final project it also helped us connect better the topics we were learning in class to something relatable for our age. It took alot of planning and writing, but I think it was one of the best final projects I have ever done. It also would help any outside who had no idea about these topics learn quickly and be entertained. It was a really helpful final!
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE.                                              -->
