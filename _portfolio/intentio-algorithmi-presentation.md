@@ -22,40 +22,21 @@ date: 2026-11-02
 ## Summary
 
 This presentation applied the four-intention framework — *intentio auctoris*, *operis*,
-*lectoris*, and *intentio algorithmi* — to a TikTok trend in 2024 where children were going into a popular makeup chain and buying expensive skincare and makeup meant for adults. 
+*lectoris*, and *intentio algorithmi* — to a TikTok trend in 2024 where children were going into a popular makeup chain and buying expensive skincare and makeup meant for adults. People were upset by this because they felt as is a child should not be encoraged to change the way they look. They felt that it was a representation of social media and beauty standards on young girls these days. They also felt that the parents should be to blame for letting their kids do this and or have access to social media at such a young age. The presentation breaks down all four intentions and explains the relation to the TikTok trend.  
 
-The central claim: recommendation systems do not serve the listener's *intentio
-lectoris* (what the listener actually wants from the listening experience). They serve
-a commercially optimized proxy for it — a model of the listener built from behavioral
-data — while simultaneously shaping the *intentio auctoris* of artists who learn to
-produce content that the algorithm surfaces. The result is a communication circuit in
-which the algorithm is not a neutral conduit but an active fourth participant,
-redirecting the intentions of both authors and audiences toward its own ends.
-
-The professional recommendation: communicators working in digital content environments
-should audit their content for algorithmic audience assumptions — not just "who is my
-reader" but "what does the system that routes this content to my reader want from it,
-and is that compatible with what I am trying to say?"
+The central claim: intentio algorithmi. The TikTok's algorithm infulenced communication. The system was the main reason that this went extremely viral and had people picking sides on the internent. The reccomendation system within TikTok determines which videos are shown to each individual user based on the for you page. If the algorithm saw that a user was watching a ton of these videos then it would promote more and more. This made viewers believe that the problem was more widespread then it actually was. Ultimately meaning that TikTok doesn't intend to influence beliefs, but it plays the role of selecting and distributing this content. 
 
 ---
 
 ## Key sources
 
 - Eco, U. (1992). *Interpretation and overinterpretation*. Cambridge University Press.
-- Hall, S. (1980). Encoding/decoding. In *Culture, media, language*.
-- van Dijck, J., Poell, T., & de Waal, M. (2018). *The platform society*. Oxford UP.
-- Evia, C., & O'Keefe, S. (forthcoming). *The uninvited author*. Scriptorium.
 
 ---
 
 **Reflection** *(added for portfolio)*
 
-The hardest part of this presentation was the distinction between *intentio lectoris*
-and the algorithmic model of *intentio lectoris*. Hall gives you the tools to see that
-preferred readings are constructed — but he is writing about television producers and
-audiences, not about a system that constructs a model of the audience from behavioral
-traces and then routes content to match that model. Van Dijck's platform logic is what
-closes the gap: the algorithm is not reading the room, it is engineering the room.
+Looking back I think this was a good example to use. It is realvant and relatable and easily connected to the four intentions. I will say it was a little difficult to be precise in specific meanings for each of the intentions since it was such a broad trend, but I think it came together well. The actual presentation went well too because I was prepared and able to answer the classes questions. One thing that could be improved on would be the visuals, it couldve used more pictures or examples of the types of videos that were shown. Overall it was fun to connect this topic to something. 
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE.                                              -->
