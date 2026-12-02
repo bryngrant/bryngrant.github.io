@@ -4,7 +4,7 @@ excerpt: "An applied research paper analyzing a club meeting at Virginia Tech wh
 collection: portfolio
 course: "COMM 2024: Media Writing"
 term: "Fall 2024"
-date: 2024-20-10
+date: 2024-10-10
 ---
 
 <!-- ============================================================ -->
