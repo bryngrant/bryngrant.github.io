@@ -1,10 +1,10 @@
 ---
-title: "Intentio Algorithmi Framework Presentation: Recommendation Engines and the Displaced Reader"
-excerpt: "A Marp presentation applying the four-intention framework to streaming recommendation systems."
+title: "Intentio Algorithmi Framework Presentation: TikTok Algorithm"
+excerpt: "A presentation applying the four-intention framework to a TikTok trend in 2024."
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
-date: 2026-10-28
+date: 2026-11-02
 ---
 
 <!-- ============================================================ -->
@@ -13,22 +13,16 @@ date: 2026-10-28
 <!-- ============================================================ -->
 
 **Assignment:** *Intentio Algorithmi* Framework Presentation
-**Presented:** October 28, 2026
-**Format:** Marp deck, published to GitHub Pages
-**Slides:** [View presentation](https://robinhokie.github.io/cmst4714-portfolio/slides/intentio-presentation.html)
+**Presented:** November 2, 2026
+**Format:** PowerPoint slide deck, presented in class
+**Slides:** [View presentation](https://virginiatech-my.sharepoint.com/:p:/g/personal/bryngrant_vt_edu/IQBSyALoz_nBQ4VIiVWVN4yiAaX-q6MXqGg7eWRmNL75qG8?e=oTGb3J)
 
 ---
-
-<!-- IMAGE EXAMPLE 4: a smaller, centered image.
-     Use an HTML <img> tag when you want to control the size. width="60%" = 60% of the page width. -->
-<img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80" alt="An audience seated in a dark auditorium facing a stage" width="60%" class="align-center">
 
 ## Summary
 
 This presentation applied the four-intention framework — *intentio auctoris*, *operis*,
-*lectoris*, and *intentio algorithmi* — to streaming music recommendation systems,
-specifically to the way a major platform's "Daily Mix" feature shapes what listeners
-hear and, over time, how they understand their own tastes.
+*lectoris*, and *intentio algorithmi* — to a TikTok trend in 2024 where children were going into a popular makeup chain and buying expensive skincare and makeup meant for adults. 
 
 The central claim: recommendation systems do not serve the listener's *intentio
 lectoris* (what the listener actually wants from the listening experience). They serve
