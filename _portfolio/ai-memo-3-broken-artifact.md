@@ -25,13 +25,13 @@ date: 2026-10-24
 
 I created a website to show how AI in job searches effect both the seeker and the lister. Here are a few pictures from my webiste with a description of what it's purpose was. 
 
-[Slide 1 of my presentation showing the overall description of the website](/images/website-page1.jpg/)
+![Slide 1 of my presentation showing the overall description of the website](/images/website-page1.jpg/)
 
 This is the intro slide of my website. This opens up the reader to what they will be understanding from the website. This was important to show the purpose of the project and how it can be useful. As later slides occur the reader will know exactly why they are reading my website and how each slide goes together. 
 
-[Slide 3 of my presentation showing interpretation and power](/images/website-page3.jpg/)
+![Slide 3 of my presentation showing interpretation and power](/images/website-page3.jpg/)
 
-This is the thrird slide of my webiste. It's purpose was to 
+This is the third slide of my webiste. It's purpose was to 
 
 ---
 
