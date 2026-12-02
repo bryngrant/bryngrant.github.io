@@ -1,6 +1,6 @@
 ---
 title: "AI Analysis Memo 1: Landscape Analysis"
-excerpt: "How you will use AI as a student."
+excerpt: "A memo to incoming Virginia Tech Students on how they can use AI safely as a student."
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
