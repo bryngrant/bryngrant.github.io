@@ -60,17 +60,16 @@ environment.
 ## Coursework Represented in This Portfolio
 
 - CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
-- CMST 4544: Public Relations Campaigns (Junior, Spring 2026)
-- CMST 3614: Organizational Communication (Junior, Fall 2025)
-- CMST 3054: Digital Media Writing (Sophomore, Fall 2024)
-- CMST 2074: Interpersonal Communication (Freshman, Spring 2024)
-- CMST 1016: Introduction to Public Speaking (Freshman, Fall 2023)
+- CMST 3124: Interpersonal Communication (Junior, Spring 2026)
+- COMM 2124: Intro to Comm Research (Junior, Fall 2025)
+- COMM 2024: Media Writing (Sophomore, Spring 2024)
+- CMST 2064: Rhetoric & Societal Change (Sophomore, Fall 2024)
+- CMST 1015: Communictaion Skills (Freshman, Fall 2023)
 
 ## Additional Relevant Coursework
 
-- CMST 3224: Communication Theory
-- ENGL 2024: AI and Writing
-- PHIL 1404: Ethics and Technology
+- MKTG 4554: Principles of Professional Selling
+- MKTG 3104: Marketing Managemnet
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE. REPLACE WITH YOUR OWN CV ABOVE THIS LINE.   -->
