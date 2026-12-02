@@ -18,12 +18,11 @@ date: 2026-09-04
 
 ---
 
-[Slide 1 of my presentation showing the overall description of the websit](/images/website-page1.jpg/)
-
 **TO:** Incoming Student at Virginia Tech
 **FROM:** Bryn Grant
 **DATE:** September 4, 2026
 **RE:** How you will use AI as a student
+
 
 In the future of your career, you will come across many uses of AI. It is important that you know
 what is safe to use and what could get you in trouble. AI has become very large in the schools
