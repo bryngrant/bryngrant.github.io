@@ -33,6 +33,7 @@ This is the intro slide of my website. This opens up the reader to what they wil
 
 This is the third slide of my webiste. It's purpose was to explain to readers what intention and power meant in the context of job searching with AI. It highlights how a job lister has a specified purpose when they post a job. They have a meaning that they want to get across to a seeker to pick the right candidate. The same goes for the job searcher. They are tailoring their CV/resume to make it sound more tasteful to the specific job they are looking for. Thus, this explained interpretation and power and how these two things coincide. AI comes into play because the reccomendation system will give things based on their interpretation. Meaning that it uses ones past experience to give jobs they beleive is a fit. 
 
+Link to this website: https://bryngrant.github.io/comm-primer/
 ---
 
 **Reflection** *(added for portfolio)*
