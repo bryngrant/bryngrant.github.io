@@ -18,6 +18,8 @@ date: 2026-09-04
 
 ---
 
+[Slide 1 of my presentation showing the overall description of the websit](/images/website-page1.jpg/)
+
 **TO:** Incoming Student at Virginia Tech
 **FROM:** Bryn Grant
 **DATE:** September 4, 2026

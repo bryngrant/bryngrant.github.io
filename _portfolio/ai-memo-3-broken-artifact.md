@@ -1,10 +1,10 @@
 ---
-title: "AI Analysis Memo 3: Broken Artifact Diagnosis"
-excerpt: "A professional memo diagnosing an AI-generated crisis communication failure using encoding/decoding and intentio algorithmi."
+title: "Primer Website: Communictaion Theories"
+excerpt: "A website discussing how AI effects job market listings and searches, while explaining through communication theories."
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
-date: 2026-11-04
+date: 2026-10-24
 ---
 
 <!-- ============================================================ -->
@@ -12,9 +12,8 @@ date: 2026-11-04
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** AI Analysis Memo 3 — Broken Artifact Diagnosis
-**Submitted:** November 4, 2026
-**Audience:** Communications Director, regional transit authority
+**Assignment:** Primer Website — AI in Job Market 
+**Submitted:** October 24, 2026
 
 ---
 
@@ -22,6 +21,8 @@ date: 2026-11-04
 **FROM:** Robin Hokie
 **DATE:** November 4, 2026
 **RE:** AI-generated service alert — encoding failure diagnosis
+
+
 
 On October 17, your agency's automated service alert system sent riders the following
 message via SMS and app notification:
